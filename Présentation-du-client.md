@@ -1,0 +1,1 @@
+Le client est, comme cité ci-dessus, un ACP d’un immeuble, plus précisément l’immeuble Jean- Vives 10. Cet immeuble est composé d’appartements où se trouve des propriétaires et des locataires.
