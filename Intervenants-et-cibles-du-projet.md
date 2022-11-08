@@ -1,0 +1,1 @@
+Les intervenants pour ce projet sont tous les membres du conseil de gérance de l’immeuble Jean-Vives 10 en tant que client et moi-même en tant que prestataire. La cible est tout d’abord pour le client du projet mais également pour les habitants de l’immeuble qui auront un accès visiteur aux plateformes.
