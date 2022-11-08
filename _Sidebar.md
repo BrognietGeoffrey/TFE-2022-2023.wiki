@@ -2,10 +2,10 @@
 2. [Description du sujet]()
 
 # Cahier des charges
-A. [Présentation du client]()
-B. [Objectifs du projet]()
-C. [Intervenants et cibles du projet]()
-D. [Besoin fonctionnels]()
+1. [Présentation du client]()
+2. [Objectifs du projet]()
+3. [Intervenants et cibles du projet]()
+4. [Besoin fonctionnels]()
 
 # 
 1. [Besoin techniques]()
