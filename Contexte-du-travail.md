@@ -1,1 +1,1 @@
-.
+Pour conclure le bachelier de technologies de l’informatique, il nous est demandé de réaliser un travail de fin d’étude qui permettra de prouver les compétences acquises tout au long de nos études.
