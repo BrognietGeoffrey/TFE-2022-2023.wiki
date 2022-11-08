@@ -1,10 +1,12 @@
 1. [Contexte du travail]()
 2. [Description du sujet]()
+
 # Cahier des charges
 A. [Présentation du client]()
 B. [Objectifs du projet]()
 C. [Intervenants et cibles du projet]()
 D. [Besoin fonctionnels]()
+
 # 
 1. [Besoin techniques]()
 
@@ -24,4 +26,4 @@ D. [Besoin fonctionnels]()
 2. [Les outils]()
 
 # Planning de travail
-1. Le planning
+1. [Le planning]()
