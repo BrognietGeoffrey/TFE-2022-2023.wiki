@@ -6,7 +6,7 @@
 1. [[Présentation du client]]
 2. [[Objectifs du projet]]
 3. [[Intervenants et cibles du projet]]
-4. [[Besoin fonctionnels]]
+4. [[Besoins fonctionnels]]
 
 # 
 1. [[Besoin techniques]]
