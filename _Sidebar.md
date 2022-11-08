@@ -9,7 +9,7 @@
 4. [[Besoins fonctionnels]]
 
 # 
-1. [[Besoin techniques]]
+1. [[Besoins techniques]]
 
 # Les outils
 1. [[Pour le frontend]]
