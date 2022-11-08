@@ -1,0 +1,1 @@
+L’objectif principal de ce projet est de fournir aux membres du conseils de gérance de l’immeuble un outil interne sous formes de deux plateformes (Web et mobile) sur lesquelles ils pourront réaliser la gestion et la comptabilité de l’immeuble. Cela permettra de fournir de qu’un fichier Excel ne peut pas fournir facilement sans grand connaissance approfondie de l’outil.
