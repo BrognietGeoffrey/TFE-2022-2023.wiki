@@ -5,7 +5,7 @@ A. [Présentation du client]()
 B. [Objectifs du projet]()
 C. [Intervenants et cibles du projet]()
 D. [Besoin fonctionnels]()
-# ------------
+# 
 1. [Besoin techniques]()
 
 # Les outils
