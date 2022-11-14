@@ -1,1 +1,6 @@
-.
+Nous passons ici à un sujet très sérieux car la sécurité du site est primordial vu que des données sensibles et personnelles seront visibles sur le site. Mais je dois garder une contrainte de prix aussi et de facilité pour qu’une personne qui se chargera du projet plus tard puisse s’en occuper facilement. Donc j’ai décidé de passer via une plateforme qui gérait tout ça pour moi, tant pour la sécurité, que pour le déploiement et le management. Deux grands leaders peuvent être comparé. Tout d’abord nous avons Heroku, qui est simple à utiliser et assez répandu et puis nous avons Kubernetes qui est assez jeune et qui ne cesse de grandir en popularité. Les avantages d’heroku sont très vite déteint par ses inconvénients qui sont le prix, la flexibilité mais surtout les performances lorsque qu’il s’agit de plus ou moins grosses applications, ce qui est le cas de ce projet. 
+
+<img src="https://miro.medium.com/max/600/1*Xyrmr3lIfdwwH638Iv0LzQ.png" width="300">
+
+Kubernetes n’a pas ce problème et surtout il possède un système de monitoring très complet et il est très facile d’utilisation. Il est également flexible car une partie tierce peut venir juste rajouter une fonctionnalité grâce à un « pods » qui est un container et implémenter cette fonctionnalité dans l’application rapidement.
+
