@@ -1,0 +1,6 @@
+Pour un travail de cette envergure, le contact et la communication avec le client est primordial. Pour le premier contact avec le client je me suis rendu chez le client qui m’a expliqué tout le système qu’il utilisait. Il m’a expliqué chaque détail et m’a surtout dressé une liste de toutes les fonctionnalités qu’il aimerait dans l’application web. Ensuite je lui ai demandé de faire des priorités des fonctionnalités afin qu’à chaque sprint, je puisse lui montrer et si possible, valider celles-ci. Et enfin après avoir trié par priorité, j’ai réalisé, avec le client, les User Stories afin qu’elles soient complètes.
+
+En ce qui concerne les sprints mentionnés ci-dessus, il s’agit de sprint de deux semaines où une réunion est prévu à chaque vendredi de fin de sprint, ce qui fait deux réunions avec le client par mois. J’ai proposé au client cette méthode car ça permettait, au cas où une fonctionnalité ne lui convient pas comme présenté, de pouvoir rebondir dessus sans trop impacter le reste du projet et sa réalisation.
+
+
+![](https://github.com/BrognietGeoffrey/TFE-2022-2023/blob/012ce3eefb7f8f9e04a3a718f88ea500f1d9d7f5/documents/Images/sprint.png)
