@@ -12,6 +12,7 @@
 1. [[Besoins techniques]]
 2. [[Gestion des utilisateurs]]
 3. [[Gestion des factures]]
+4. [[Gestions des historiques]]
 
 # Les outils
 1. [[Pour le frontend]]
