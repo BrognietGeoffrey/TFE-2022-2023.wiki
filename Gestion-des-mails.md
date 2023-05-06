@@ -1,4 +1,4 @@
-# US-4.1 : Création d'un mail 
+# US-5.1 : Création d'un mail 
 
 ## 🚫 Qui a accès à cette US ?
 
