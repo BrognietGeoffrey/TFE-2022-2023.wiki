@@ -176,7 +176,7 @@ Cette route créée des TVA
 
 ❌ Si la requête n'est pas un succès, la route ne rajoute rien et indique un message d'erreur
 
-# US-8.7 : Modification d'une TVA 
+# US-8.6 : Modification d'une TVA 
 
 ## 🚫 Qui a accès à cette US ?
 
