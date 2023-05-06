@@ -14,6 +14,10 @@
 3. [[Gestion des factures]]
 4. [[Gestion des historiques]]
 5. [[Gestion des vues]]
+6. [[Gestion des mails]]
+7. [[Gestion des commentaires]]
+8. [[Gestion des facturiers]]
+9. [[Gestion des éléments de factures]]
 
 # Les outils
 1. [[Pour le frontend]]
