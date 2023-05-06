@@ -23,8 +23,6 @@ Le client peut, via le bouton Facturier dans la barre de navigation et via le bo
 * Libelle de la facture
 * Objet de la facture
 * Decompte de la facture
-* Fournisseur de la facture
-* Client de la facture
 * Extrait de la facture
 * Tva de la facture
 
