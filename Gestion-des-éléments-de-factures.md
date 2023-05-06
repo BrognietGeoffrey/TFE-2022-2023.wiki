@@ -211,3 +211,78 @@ Cette route modifie des TVA
 ✅ Si la requête est un succès, un message de confirmation s'affiche. 
 
 ❌ Si la requête n'est pas un succès, la route ne rajoute rien et indique un message d'erreur
+
+# US-8.7 : Création d'un décompte 
+
+## 🚫 Qui a accès à cette US ?
+
+Seuls les membres du conseil de gérance ayant le role Admin ou Moderator peuvent avoir accès à cette fonctionnalité
+
+     En tant que client, je souhaite pouvoir créer des décomptes que je pourrais utiliser pour réaliser la comptabilité lorsque que j'ajoute des factures.    
+
+## 💼 Prérequis pour la réalisation de cette US : 
+- Les tables Decomptes doit exister dans la base de données
+
+## Les détails de cette US
+
+Le client peut créer des décomptes dans la section de création des décomptes.  
+
+## Critères de validation de l'US
+
+- [x] Le décompte se créé sans soucis.
+
+
+## Route de l'API
+````json 
+method : POST
+url : /api/decomptes
+body : 
+{
+   "num_decompte" : "Numéro du décompte",
+   "title_decompte: "Titre du décompte"
+ 
+}
+````
+Cette route créée des décomptes 
+
+✅ Si la requête est un succès, un message de confirmation s'affiche. 
+
+❌ Si la requête n'est pas un succès, la route ne rajoute rien et indique un message d'erreur
+
+# US-8.8 : Modification d'un décompte 
+
+## 🚫 Qui a accès à cette US ?
+
+Seuls les membres du conseil de gérance ayant le role Admin ou Moderator peuvent avoir accès à cette fonctionnalité
+
+     En tant que client, je souhaite pouvoir modifier des décomptes que ce soit à cause de fautes de frappe, de changement de comptabilité ou tout autre raison
+
+## 💼 Prérequis pour la réalisation de cette US : 
+- Les tables Decomptes doit exister dans la base de données
+
+## Les détails de cette US
+
+Le client peut modifier des décomptes dans le tableau regroupant la listes des décomptes  
+
+## Critères de validation de l'US
+
+- [x] Le décompte se modifie sans soucis.
+
+
+## Route de l'API
+````json 
+method : PUT
+url : /api/decomptes/:id
+body : 
+{
+   "num_decompte" : "Numéro du décompte",
+   "title_decompte: "Titre du décompte"
+ 
+}
+````
+Cette route modifie des décomptes 
+
+✅ Si la requête est un succès, un message de confirmation s'affiche. 
+
+❌ Si la requête n'est pas un succès, la route ne rajoute rien et indique un message d'erreur
+
