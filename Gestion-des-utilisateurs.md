@@ -143,3 +143,10 @@ Comme précisé dans les critères de validations :
 Seuls les membres du conseil de gérance ayant le role Admin et Moderator peuvent rechercher un utilisateur
 
      En tant que client, je souhaite pouvoir rechercher des utilisateurs afin de les retrouver de manière plus simples et rapides.  
+
+# US-1.4 : Trier la liste des utilisateurs
+## 🚫 Qui a accès à cette US ?
+
+Seuls les membres du conseil de gérance ayant le role Admin et Moderator peuvent rechercher un utilisateur
+
+     En tant que client, je souhaite pouvoir trier la liste des utilisateurs sur les critères de mon choix afin de les retrouver plus facilement
