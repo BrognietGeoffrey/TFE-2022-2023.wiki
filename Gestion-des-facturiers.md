@@ -183,7 +183,7 @@ Le client peut, via le bouton de tri dans la table regroupant les facturiers, tr
 
 - [x] Le client peut trier la liste des factures comme il le souhaite. 
 
-# US-2.4 : Rechercher un facturier le facturiers
+# US-2.5 : Rechercher un facturier le facturiers
 
 ## 🚫 Qui a accès à cette US ?
 
