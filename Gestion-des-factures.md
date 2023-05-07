@@ -141,3 +141,27 @@ Le client peut, via le bouton de tri dans la table regroupant les factures, trie
 ✅ Si la requête est un succès, un message de confirmation s'affiche. 
 
 ❌ Si la requête n'est pas un succès, la route ne rajoute rien et indique un message d'erreur
+
+# US-2.5 : Consulter la liste des factures 
+
+## 🚫 Qui a accès à cette US ?
+
+Seuls les membres du conseil de gérance ayant le role Admin ou Moderator peuvent avoir accès à cette fonctionnalité
+
+     En tant que client, je souhaite pouvoir consulter la liste des factures simplement et rapidement. 
+
+## 💼 Prérequis pour la réalisation de cette US : 
+- La table des Factures doit exister dans la base de données 
+
+## Les détails de cette US
+
+Le client peut, via le bouton "Base de données" et ensuite l'onglet "Factures", accéder à toutes les factures qui ont été ajoutées
+
+## Critères de validation de l'US
+
+- [x] Le client peut consulter la liste des factures
+ 
+
+✅ Si la requête est un succès, un message de confirmation s'affiche. 
+
+❌ Si la requête n'est pas un succès, la route ne rajoute rien et indique un message d'erreur
