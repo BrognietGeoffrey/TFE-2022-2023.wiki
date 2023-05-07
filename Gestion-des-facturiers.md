@@ -183,3 +183,13 @@ Le client peut, via le bouton de tri dans la table regroupant les facturiers, tr
 
 - [x] Le client peut trier la liste des factures comme il le souhaite. 
 
+# US-2.4 : Rechercher un facturier le facturiers
+
+## 🚫 Qui a accès à cette US ?
+
+Seuls les membres du conseil de gérance ayant le role Admin ou Moderator peuvent avoir accès à cette fonctionnalité
+
+     En tant que client, je souhaite pouvoir rechercher un facturier selon les critères de mon choix. 
+
+
+
