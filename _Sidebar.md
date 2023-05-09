@@ -18,6 +18,8 @@
 7. [[Gestion des commentaires]]
 8. [[Gestion des facturiers]]
 9. [[Gestion des éléments de factures]]
+10. [[ Gestion des fournisseurs]]
+11. [[ Gestion des clients (habitants)]]
 
 # Les outils
 1. [[Pour le frontend]]
