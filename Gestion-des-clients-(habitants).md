@@ -96,14 +96,14 @@ Comme précisé dans les critères de validations :
 
 ❌ Si la requête n'est pas un succès, la route ne rajoute rien et indique un message d'erreur
 
-# US-1.3 : Rechercher un client
+# US-9.3 : Rechercher un client
 ## 🚫 Qui a accès à cette US ?
 
 Seuls les membres du conseil de gérance ayant le role Admin et Moderator peuvent rechercher un client
 
      En tant que client, je souhaite pouvoir rechercher des clients afin de les retrouver de manière plus simples et rapides.  
 
-# US-1.4 : Trier la liste des clients
+# US-9.4 : Trier la liste des clients
 ## 🚫 Qui a accès à cette US ?
 
 Seuls les membres du conseil de gérance ayant le role Admin et Moderator peuvent trier la liste des clients
