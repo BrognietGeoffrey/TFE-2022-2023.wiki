@@ -1,4 +1,4 @@
-Un utilisateur peut être un habitant d'un immeuble mais peut être également un membre du conseil de gérance. 
+Un fournisseur est une personne ou société extérieure à l'immeuble ayant des contrats avec l'immeuble. 
 
 # US-9.1 : Création d'un fournisseur 
 
